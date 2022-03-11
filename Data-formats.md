@@ -21,7 +21,7 @@ A few basic formats seem to be:
 
 ## Victor
 * Date
-* Hours
+* Hours (rounded to nearest 3 minute interval, so decimal value is pretty)
 * Project
 * Task
 
@@ -30,3 +30,30 @@ A few basic formats seem to be:
 * Project
 * Hours (one total number for that day, usually rounded to whole hours, sometimes to half hours)
 * Comment
+
+# WikiSuite example
+## Timesheet format from a real-world app (abstract)
+* description (text)
+* minutes worked (integer)
+* hours worked (float, calculated)
+* worker (User) - external reference
+* date (date)
+* job (string) - external reference
+* task (relation, multiple) - external reference
+* invoice id to client (string)
+* invoice id from worker (string)
+* internal note (text)
+* extra information (text)
+* on premise? (dropdown)
+* assessment (string) - type of work done
+* reviewed by manager (dropdown)
+
+## Sample data
+```
+description,minutes worked,hours worked,worker,date,job,task,invoice id to client,invoice id from worker,internal note,extra information,on premise?,assessment,reviewed by manager
+"went through the account, was locked out initially, after many attempts finally able to get in and can assure its working perfectly.",25,0.42,*redacted*,2022-03-09,Sales and Marketing,*redacted*,,,,,,Growth: Marketing,
+"Add Fields on Patient tracker
+Add Patient History tracker
+Add Patient Vital sign tracker
+Add Pages",90,1.5,*redacted*,2022-03-04,Docto4all,Configuration of prototype,,HETSMU0122,,,,,Yes
+```
