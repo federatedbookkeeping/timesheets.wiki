@@ -1,5 +1,7 @@
 To ensure that this project credibly fulfils its stated and intended aims, evidence is required.  There are two complementary aspects to that: tests that pass and demonstrations.
 
+> [Discussion ticket for this page](https://github.com/federatedbookkeeping/timesheets/issues/42)
+
 # Testing
 This involves each system in the federation having tests that indicate whether it can share data with the other two.
 
