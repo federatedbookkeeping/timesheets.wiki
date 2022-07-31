@@ -7,7 +7,9 @@ This is currently captured in [here](https://github.com/m-ld/timeld/blob/main/do
 ## Ponder Source PreJournal
 There is an instance of Prejournal at https://time.pondersource.com that tracks timesheet data for Ponder Source team members, and for other teams (m-ld, Muze, EvoluData, etc.), if those data have been transmitted to PreJournal.
 
-Submissions can use an account called 'example' (intended for debug use), such as in the following snippet:
+Members of the Ponder Source team (@ishifoev, @michielbdejong) can administer the server using the scripts from [this private repo](https://github.com/pondersource-books/time) which contains password settings etc. For generic instructions on how to administer a Prejournal server, see the main website of the [Prejournal](https://prejournal.org/) software project.
+
+If you want to share your personal timesheets through time.pondersource.com, ping @michielbdejong or @ishifoev in the [Federated Timesheets Gitter channel](https://gitter.im/federatedbookkeeping/timesheets) to get an account, and then access its API such as in the following snippet:
 ```
 curl -d'["nlnet-timesh:Federated Timesheets","0","100"]' https://example:password123@time.pondersource.com/v1/print-timesheet-json
 [
