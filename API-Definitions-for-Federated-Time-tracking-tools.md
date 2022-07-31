@@ -9,30 +9,9 @@ There is an instance of Prejournal at https://time.pondersource.com that tracks 
 
 Members of the Ponder Source team (@ishifoev, @michielbdejong) can administer the server using the scripts from [this private repo](https://github.com/pondersource-books/time) which contains password settings etc. For generic instructions on how to administer a Prejournal server, see the main website of the [Prejournal](https://prejournal.org/) software project.
 
-If you want to share your personal timesheets through time.pondersource.com, ping @michielbdejong or @ishifoev in the [Federated Timesheets Gitter channel](https://gitter.im/federatedbookkeeping/timesheets) to get an account, and then access its API such as in the following snippet:
-```
-curl -d'["nlnet-timesh:Federated Timesheets","0","100"]' https://example:password123@time.pondersource.com/v1/print-timesheet-json
-[
-    {
-        "id": 1,
-        "worker": "ismoil",
-        "project": "nlnet-timesh:Federated Timesheets",
-        "timestamp_": "2022-09-12 00:00:00",
-        "amount": "40",
-        "description": ""
-    }
-]
-```
+If you want to share your personal timesheets through time.pondersource.com, ping @michielbdejong or @ishifoev in the [Federated Timesheets Gitter channel](https://gitter.im/federatedbookkeeping/timesheets) to get an account, and then access its API as described in [the Prejournal docs section about time-pondersource-com usage](https://github.com/pondersource/prejournal#usage-timepondersourcecom).
 
-The structure for data submitted includes the following fields:  
-
-`command`: this can be `worked-hours`, `update-entry`, etc.
-`id`: the URI for the entry  
-`worker`: the user identity whose time is being recorded  
-`project`: the project the timesheet relates to  
-`timestamp`: the date of the timesheet entry  
-`amount`: the duration of time worked in the entry  
-`description`: optional  
+Note that Prejournal (or at least this current configuration of it) uses a Source-as-Truth architecture, and its database contents will be reset from the original source documents periodically. This means write operations that you push to its API don't stick! You can push data to time-pondersource-com but it will only exist until the next time the server is reset. It will then reload its data from your system using API "pull", and (if all pushes were correct) reach the same state as before the server reset.
 
 Ponder Source will be loading real live data into this instance once it's got appropriate access control in place.
 
