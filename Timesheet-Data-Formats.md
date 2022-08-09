@@ -1,6 +1,6 @@
-# Timesheet data formats
+In the early stages of the project, we expended a great deal of effort on researching and discussing data formats for timesheets.  As expected, we found both similarities and differences between the existing time-tracking tools examined.  The similarities included metadata named identically in many of these (e.g. "duration"), as well as metadata called different things (e.g. "Hours" vs. "Period" and "Task" vs. "Activity") but conceptually the same thing.  The differences included such things as time units for durations, granularity of tasks. etc.
 
-__WARNING: early draft!__
+__WARNING: still in draft!__
 
 A few basic formats seem to be:
 * a "timesheet" is an exhaustive description of the hours worked by
@@ -17,7 +17,8 @@ A few basic formats seem to be:
 ## Angus
 * Date
 * Task
-* Time Spent
+* Start
+* Duration
 
 ## Victor
 * Date
