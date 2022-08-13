@@ -18,4 +18,6 @@ Ponder Source will be loading real live data into this instance once it's got ap
 User identities will also be created for the other two Tier-2 systems in the network ([timeld](https://timeld.org/) and [WikiSuite](https://timesheet.dev3.evoludata.com/)).
 
 ## WikiSuite
-(to be added)
+https://gitter.im/federatedbookkeeping/timesheets?at=626a7fead30b6b44ebc2a8ab
+
+> Demo site you can use to review: https://timesheet.dev3.evoludata.com/ - register, login and follow instructions on the home page. By default, we have an empty Tiki installation with timesheets (https://profiles.tiki.org/Timesheets) profile applied. This creates a sample tracker app to track user's time, 2 tabular formats to import/export (from Time.json format and full/complete format to be used for WikiSuite - this latter one is going to evolve to cover the data model we come up with). Tabulars can be used to import/export to/from csv/json format. URIs are automatically generated and used for deduplication. APIs to import/export are also available: https://timesheet.dev3.evoludata.com/api/#/default/get_tabulars__tabularId__export and https://timesheet.dev3.evoludata.com/api/#/default/post_tabulars__tabularId__import - auth tokens are required, so if you want to use them, please register and let me know to create tokens for your users (currently admin-only task))
