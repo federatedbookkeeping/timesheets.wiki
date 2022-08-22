@@ -1,3 +1,6 @@
+See https://github.com/federatedbookkeeping/timesheets/tree/main/data-formats for examples of the various data formats we support, and https://github.com/federatedbookkeeping/timesheets/blob/main/glossary.md for a glossary of column names used in those.
+
+
 In the early stages of the project, we expended a great deal of effort on researching and discussing data formats for timesheets.  As expected, we found both similarities and differences between the existing time-tracking tools examined.  The similarities included metadata named identically in many of these (e.g. "duration"), as well as metadata called different things (e.g. "Hours" vs. "Period" and "Task" vs. "Activity") but conceptually the same thing.  The differences included such things as time units for durations, granularity of tasks. etc.
 
 __WARNING: still in draft!__
