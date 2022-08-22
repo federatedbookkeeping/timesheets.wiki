@@ -1,0 +1,1 @@
+See https://github.com/federatedbookkeeping/timesheets/blob/main/apps-list.md
