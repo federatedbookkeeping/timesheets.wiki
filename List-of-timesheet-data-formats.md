@@ -1,0 +1,1 @@
+See https://github.com/federatedbookkeeping/timesheets/tree/main/data-formats
