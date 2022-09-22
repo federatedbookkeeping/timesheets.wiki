@@ -35,5 +35,3 @@ This is a pretty straight-forward situation in an MVC application, right?
 * The Comments.list function would filter based on canRead.
 * The Comments.get function would throw an error if canRead returns false.
 * The Comments.add/update functions would throw an error if canWrite returns false.
-
-What would this look like with m-ld?
