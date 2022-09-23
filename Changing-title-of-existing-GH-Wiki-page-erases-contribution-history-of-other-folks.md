@@ -14,3 +14,5 @@ Hi, this is Michiel editing
 And adding something with an error corrected
 
 Thanks Michiel!
+
+**Update 2022-09-23 17:41 BST**: GitHub Support confirms this is a known issue, reported by others, and tracked internally.  I have asked for an externally accessible Issue or Backlog entry to track their progress on resolving it.
