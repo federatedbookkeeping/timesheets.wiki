@@ -8,3 +8,5 @@ This is a dummy page intended to reproduce an issue identified with another page
 4. Check the page's edit history.
 
 Over to you, Michiel!
+
+Hi, this is Michiel editing
