@@ -10,3 +10,5 @@ This is a dummy page intended to reproduce an issue identified with another page
 Over to you, Michiel!
 
 Hi, this is Michiel editing
+
+And adding somethig with an error
