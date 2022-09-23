@@ -11,4 +11,4 @@ Over to you, Michiel!
 
 Hi, this is Michiel editing
 
-And adding somethig with an error
+And adding something with an error corrected
