@@ -1,9 +1,10 @@
 # Brainstorming
 
-
 ## Strawman simple bug tracker
+Motivation: bug-tracking is regularly a multi-organisational and multi-system endeavour, with contributions drawn from the ranks of both individual freelancers / volunteers, and corporates / SMBs.  The time-criticality of some bug categories (such as security vulnerabilities) makes it advantageous for all participants to have access to the same data, but in different bug-tracking tools.  If, for example, a SaaS provider uses open source components for their application, and an issue is reported to them by a customer, that issue will need to be tracked to resolution.  The underlying cause of that issue might be a bug in a supporting open source component, which would be raised as an Issue on its public repo (e.g. GitHub).  Furthermore, the end customer may have logged the original issue in a system internal to them, and wish to track it there too.  Being able to federate these bug-tracking systems to share relevant data about issues would improve productivity and data integrity.
+
 ### Problem Statement
-To think about if and how we could use m-ld for a federated bug tracker, consider the following simple product description.
+To investigate whether and how we might use m-ld in a federation bug tracker, considering the following simple product description.
 
 Say companies A, B and C collaborate on a bug. It has a status (open/closed) and a list of comments. Each comment has a text string (the comment), an author-employer enum (A, B or C), and a status (draft/final).
 
