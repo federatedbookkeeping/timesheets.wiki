@@ -3,7 +3,14 @@
 ## Strawman simple bug tracker
 Motivation: bug-tracking is regularly a multi-organisational and multi-system endeavour, with contributions drawn from the ranks of both individual freelancers / volunteers, and corporates / SMBs.  The time-criticality of some bug categories (such as security vulnerabilities) makes it advantageous for all participants to have access to the same data, but in different bug-tracking tools.  If, for example, a SaaS provider uses open source components for their application, and an issue is reported to them by a customer, that issue will need to be tracked to resolution.  The underlying cause of that issue might be a bug in a supporting open source component, which would be raised as an Issue on its public repo (e.g. GitHub).  Furthermore, the end customer may have logged the original issue in a system internal to them (e.g. Atlassian's JIRA), and wish to track it there too, but with additional internal-only data.  Being able to federate these bug-tracking systems to share relevant data about issues would improve productivity and data integrity.
 
-### Problem Statement
+### Live Collaboration Problem Statement
+It can be complex to fill out details of a bug tracking form during the ticket's lifecycle. For example in a work planning meeting, it can be wasteful and frustrating to wait for the one person who has the ticket locked to type, especially if other people are better qualified for filling in some parts of the form.
+
+It would be better to have everyone in the meeting able to fill in relevant parts of the form, and correct others as they type, like in a shared document. This solution should also apply to other collaborative parts of the workflow, like Wiki pages.
+
+(Note that multi-player editing does not mean chaos, because people naturally cooperate; it is better for the human collaboration to be the limiting factor instead of the software's locking behaviour.)
+
+### Access Control Problem Statement
 To investigate whether and how we might use m-ld in a federation bug tracker, considering the following simple product description.
 
 Say companies A, B and C collaborate on a bug. It has a status (open/closed) and a list of comments. Each comment has a text string (the comment), an author-employer enum (A, B or C), and a status (draft/final).
