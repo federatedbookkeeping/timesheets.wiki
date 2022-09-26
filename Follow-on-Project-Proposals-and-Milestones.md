@@ -4,8 +4,8 @@ https://nlnet.nl/entrust/ 1 October
 
 ## Ideas for milestones to include
 * Augment the Federated Timesheets network to support tasks as well as timesheet entries. A timesheet entry can be linked to a task, but the tasks lives "next to" the timesheet entry, on the same home server.
-* See the value of m-ld's live linked data capabilities in a network where each node runs m-ld.
 * Tasks living on some oft-used "non-federated" Bug Tracker, e.g. GitHub, Jira, etc.
+* See the value of m-ld's live linked data capabilities in a network where each node runs m-ld.
 * Live data sync in a network where each node runs Prejournal with Filtered Diff Propagation
 * Live data sync in a heterogeneous network (some m-ld nodes, some prejournal nodes, some non-federated nodes)
 
