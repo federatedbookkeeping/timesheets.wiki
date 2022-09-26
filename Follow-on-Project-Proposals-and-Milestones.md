@@ -2,6 +2,13 @@
 ## Funding opportunity
 https://nlnet.nl/entrust/ 1 October
 
+## Ideas for milestones to include
+* Augment the Federated Timesheets network to support tasks as well as timesheet entries. A timesheet entry can be linked to a task, but the tasks lives "next to" the timesheet entry, on the same home server.
+* See the value of m-ld's live linked data capabilities in a network where each node runs m-ld.
+* Tasks living on some oft-used "non-federated" Bug Tracker, e.g. GitHub, Jira, etc.
+* Live data sync in a network where each node runs Prejournal
+* Live data sync in a heterogeneous network (some m-ld nodes, some prejournal nodes, some non-federated nodes)
+
 ## Strawman simple bug tracker
 Motivation: bug-tracking is regularly a multi-organisational and multi-system endeavour, with contributions drawn from the ranks of both individual freelancers / volunteers, and corporates / SMBs.  The time-criticality of some bug categories (such as security vulnerabilities) makes it advantageous for all participants to have access to the same data, but in different bug-tracking tools.  If, for example, a SaaS provider uses open source components for their application, and an issue is reported to them by a customer, that issue will need to be tracked to resolution.  The underlying cause of that issue might be a bug in a supporting open source component, which would be raised as an Issue on its public repo (e.g. GitHub).  Furthermore, the end customer may have logged the original issue in a system internal to them (e.g. Atlassian's JIRA), and wish to track it there too, but with additional internal-only data.  Being able to federate these bug-tracking systems to share relevant data about issues would improve productivity and data integrity.
 
