@@ -1,4 +1,6 @@
 # Brainstorming
+## Funding opportunity
+https://nlnet.nl/entrust/ 1 October
 
 ## Strawman simple bug tracker
 Motivation: bug-tracking is regularly a multi-organisational and multi-system endeavour, with contributions drawn from the ranks of both individual freelancers / volunteers, and corporates / SMBs.  The time-criticality of some bug categories (such as security vulnerabilities) makes it advantageous for all participants to have access to the same data, but in different bug-tracking tools.  If, for example, a SaaS provider uses open source components for their application, and an issue is reported to them by a customer, that issue will need to be tracked to resolution.  The underlying cause of that issue might be a bug in a supporting open source component, which would be raised as an Issue on its public repo (e.g. GitHub).  Furthermore, the end customer may have logged the original issue in a system internal to them (e.g. Atlassian's JIRA), and wish to track it there too, but with additional internal-only data.  Being able to federate these bug-tracking systems to share relevant data about issues would improve productivity and data integrity.
